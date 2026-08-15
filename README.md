@@ -4,7 +4,6 @@
 
 [![Standard](https://img.shields.io/badge/C%2B%2B-17%2F20-blue.svg)](https://en.wikipedia.org/wiki/C%2B%2B#Standardization)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20WSL2-orange.svg)]()
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 `WiscKey-LSM` 是一个基于 **LSM-Tree** 与 **WiscKey 键值分离架构** 的高性能单机嵌入式 Key-Value 存储引擎，使用现代 C++ 构建。
 
