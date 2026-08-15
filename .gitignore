@@ -1,4 +1,8 @@
-cat << 'EOF' > .gitignore
+cat << 'EOF' >> .gitignore
+.cache/
+threadpool_test
+tmp
+EOF
 
 build/
 bin/
